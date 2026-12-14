@@ -130,6 +130,17 @@
       text-decoration: none; box-shadow: 0 4px 12px rgba(37,99,235,.25);
     }
     .demo-link:hover { background: #1d4ed8; }
+    .proof {
+      display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;
+      margin-top: 22px; padding: 20px; background: #f8fafc; border-radius: 12px;
+    }
+    .proof figure { margin: 0; width: 220px; text-align: center; }
+    .proof img {
+      width: 100%; height: auto; display: block; border-radius: 14px;
+      border: 1px solid #e2e8f0; box-shadow: 0 6px 18px rgba(15,23,42,.12);
+    }
+    .proof figcaption { margin-top: 10px; font-size: .9rem; color: #475569; line-height: 1.6; }
+    @media (max-width: 560px) { .proof { gap: 12px; padding: 14px; } .proof figure { width: calc(50% - 6px); } }
     .placeholder { color: #94a3b8 !important; font-style: italic; }
     .hint {
       margin-top: 16px; padding: 12px 16px;
@@ -236,6 +247,16 @@
         <div class="answer">
           <p>我在學習 React 的時候，訂閱了彭彭的 YouTube 和六角學院的 React 課程，但還是卡在 <code>state</code> 和 <code>props</code> 的觀念，還遇到 <code>useEffect</code> 無限循環。</p>
           <p>後來我把錯誤訊息貼給 AI，請它說明原因。我把 AI 當成<strong>陪練而不是代寫</strong>，不只學會了 React，也學會怎麼拆解問題、自主學習。</p>
+          <div class="proof">
+            <figure>
+              <img src="images/youtube-member.webp" alt="加入彭彭 YouTube 頻道會員的歡迎畫面" loading="lazy">
+              <figcaption>加入彭彭的 YouTube 頻道會員</figcaption>
+            </figure>
+            <figure>
+              <img src="images/course-badges.webp" alt="YouTube 課程畢業生徽章：TypeScript、React、JavaScript ES6、HTML/CSS/JavaScript" loading="lazy">
+              <figcaption>完成 HTML/CSS/JS、ES6、React、TypeScript 課程的畢業徽章</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
